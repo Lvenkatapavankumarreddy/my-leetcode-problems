@@ -5,8 +5,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Lvenkatapavankumarreddy/my-leetcode-problems/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Lvenkatapavankumarreddy/my-leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 ## Prefix Sum
 |  |
 | ------- |
 | [2256-minimum-average-difference](https://github.com/Lvenkatapavankumarreddy/my-leetcode-problems/tree/master/2256-minimum-average-difference) |
+## Hash Table
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Lvenkatapavankumarreddy/my-leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
+## Simulation
+|  |
+| ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Lvenkatapavankumarreddy/my-leetcode-problems/tree/master/2295-replace-elements-in-an-array) |
 <!---LeetCode Topics End-->
