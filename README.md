@@ -27,4 +27,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/Lvenkatapavankumarreddy/my-leetcode-problems/tree/master/1844-replace-all-digits-with-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/Lvenkatapavankumarreddy/my-leetcode-problems/tree/master/3983-subsequence-after-one-replacement) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Lvenkatapavankumarreddy/my-leetcode-problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
